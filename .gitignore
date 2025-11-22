@@ -1,0 +1,22 @@
+# WordPress Core (do not track)
+wp-admin/
+wp-includes/
+
+# Sensitive files
+wp-config.php
+.env
+*.log
+
+# Uploads (usually heavy, don't track)
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+
+# Vendor and node modules
+node_modules/
+vendor/
+
+# System files
+.DS_Store
+Thumbs.db
